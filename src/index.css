@@ -1,0 +1,403 @@
+/* === GLOBAL STYLES === */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #fff6ee, #ffffff);
+  color: #2f2f2f;
+}
+
+/* === HERO SECTION === */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+/* === TEA FEED CARDS (THIS MAKES IT POP) === */
+.tea-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.2rem;
+  margin: 1.2rem auto;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.tea-text {
+  font-size: 1.05rem;
+  margin: 1rem 0;
+}
+
+.tea-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.actions button {
+  background: #ffb703;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 6px 14px;
+}
+
+/* === STORE CARDS === */
+.store-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+/* === LOGIN PAGE === */
+/* === LOGIN PAGE === */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  position: relative;
+  overflow: hidden;
+  background: #fff6ee;
+}
+
+.login-caption {
+  font-size: 1.2rem;
+  font-weight: 600;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+}
+
+.login-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.login-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  margin-bottom: 1rem;
+}
+
+.login-input::placeholder {
+  font-weight: 600;
+}
+
+.login-checkbox {
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 999px;
+  background: #ffb703;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+/* === FLOATING DOTS BACKGROUND (LOGIN) === */
+
+.login-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255,183,3,0.15) 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(239,71,111,0.12) 0%, transparent 40%);
+
+  animation: floatBg 10s ease-in-out infinite alternate;
+
+  z-index: 0;
+  pointer-events: none;
+}
+
+@keyframes floatBg {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-20px);
+  }
+}
+
+
+/* === NAVBAR (PROFESSIONAL) === */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #6f4e37;
+  color: white;
+  flex-wrap: wrap;
+}
+
+.navbar-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.navbar-center {
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.navbar-user {
+  opacity: 0.85;
+}
+
+.navbar-right button {
+  background: white;
+  color: #6f4e37;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 6px 14px;
+  margin-left: 6px;
+}
+.feed-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 1.5rem 0;
+}
+.page {
+  max-width: 800px;
+  margin: auto;
+  padding: 1.5rem 1rem;
+}
+.hero-caption {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  opacity: 0.95;
+}
+/* === SPILL TEA PAGE === */
+
+.spill-container {
+  max-width: 520px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.spill-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.3rem;
+}
+
+.spill-caption {
+  font-size: 1.1rem;
+  font-weight: 600;
+  opacity: 0.85;
+  margin-bottom: 1.5rem;
+}
+
+.spill-textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+  resize: none;
+}
+
+.spill-textarea:focus {
+  outline: none;
+  border-color: #ffb703;
+}
+
+.spill-actions {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.spill-select {
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  border: 1px solid #ddd;
+  font-weight: 600;
+}
+
+.spill-btn {
+  padding: 0.7rem 1.6rem;
+  border-radius: 999px;
+  background: #ffb703;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.spill-btn:hover {
+  transform: scale(1.05);
+}
+/* === STORE PAGE === */
+
+.store-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-top: 1rem;
+}
+
+.store-caption {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  opacity: 0.85;
+  margin-bottom: 2rem;
+}
+
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.store-card {
+  background: white;
+  padding: 1.8rem 1.2rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.store-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+}
+
+.store-emoji {
+  font-size: 3rem;
+  margin-bottom: 0.6rem;
+}
+
+.store-desc {
+  font-size: 0.95rem;
+  opacity: 0.75;
+  margin-bottom: 0.6rem;
+}
+
+.store-cost {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.store-btn {
+  padding: 0.6rem 1.6rem;
+  border-radius: 999px;
+  border: none;
+  background: #ffb703;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.store-btn:disabled {
+  background: #ddd;
+  cursor: not-allowed;
+}
+.login-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255,183,3,0.15) 0, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(239,71,111,0.12) 0, transparent 40%);
+  animation: floatBg 10s ease-in-out infinite alternate;
+  z-index: -1;
+}
+
+@keyframes floatBg {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-20px);
+  }
+}
+/* === LOGIN PAGE BASE === */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  position: relative;
+  overflow: hidden;
+
+  background: #fff6ee;
+}
+
+/* === FLOATING DOTS ANIMATION === */
+.login-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255,183,3,0.15) 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(239,71,111,0.12) 0%, transparent 40%);
+
+  animation: floatBg 12s ease-in-out infinite alternate;
+
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* === KEEP CARD ABOVE BACKGROUND === */
+.login-card {
+  position: relative;
+  z-index: 1;
+}
+
+/* === KEYFRAMES === */
+@keyframes floatBg {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-25px);
+  }
+}
+
